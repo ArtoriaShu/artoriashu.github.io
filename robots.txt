@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artoriashu.github.io/ParcelZip/sitemap.xml
